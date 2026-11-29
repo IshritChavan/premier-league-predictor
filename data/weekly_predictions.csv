@@ -1,7 +1,11 @@
 Date,Time,Season,Matchweek,Home_Team,Away_Team,Predicted_Result,Home_Win_Probability,Draw_Probability,Away_Win_Probability,Home_Or_Draw_Probability,Draw_Or_Away_Probability,Best_Single_Result,Best_Single_Probability,Highest_Probability_Market,Highest_Probability,Confidence
-2026-11-29,06:05,2026-27,12,Brighton,Newcastle,H,0.652,0.1829,0.165,0.835,0.348,Home Win,0.652,Home or Draw,0.835,High
-2026-11-29,08:30,2026-27,12,Arsenal,Man City,H,0.5875,0.2097,0.2028,0.7972,0.4125,Home Win,0.5875,Home or Draw,0.7972,Medium
-2026-11-29,06:05,2026-27,12,Sunderland,Tottenham,A,0.2445,0.3289,0.4266,0.5734,0.7555,Away Win,0.4266,Draw or Away,0.7555,Medium
-2026-11-29,04:00,2026-27,12,Everton,Liverpool,A,0.2674,0.2627,0.47,0.53,0.7326,Away Win,0.47,Draw or Away,0.7326,Medium
-2026-11-29,06:05,2026-27,12,Crystal Palace,Hull City,A,0.3566,0.2815,0.3619,0.6381,0.6434,Away Win,0.3619,Draw or Away,0.6434,Low
-2026-11-29,06:05,2026-27,12,Fulham,Bournemouth,A,0.3708,0.2399,0.3893,0.6107,0.6292,Away Win,0.3893,Draw or Away,0.6292,Low
+2026-12-02,12:15,2026-27,13,Aston Villa,Everton,H,0.6457,0.2414,0.1129,0.8871,0.3543,Home Win,0.6457,Home or Draw,0.8871,High
+2026-12-02,11:30,2026-27,13,Liverpool,Sunderland,H,0.7073,0.1788,0.114,0.886,0.2927,Home Win,0.7073,Home or Draw,0.886,High
+2026-12-02,11:30,2026-27,13,Man City,Leeds,H,0.6801,0.1886,0.1313,0.8687,0.3199,Home Win,0.6801,Home or Draw,0.8687,High
+2026-12-02,11:30,2026-27,13,Chelsea,Crystal Palace,H,0.7054,0.1474,0.1472,0.8528,0.2946,Home Win,0.7054,Home or Draw,0.8528,High
+2026-12-02,11:30,2026-27,13,Hull City,Nott'm Forest,A,0.2588,0.2986,0.4426,0.5574,0.7412,Away Win,0.4426,Draw or Away,0.7412,Medium
+2026-12-02,12:15,2026-27,13,Bournemouth,Brighton,H,0.49,0.2205,0.2895,0.7105,0.51,Home Win,0.49,Home or Draw,0.7105,Medium
+2026-12-02,12:15,2026-27,13,Brentford,Arsenal,A,0.3107,0.3214,0.3679,0.6321,0.6893,Away Win,0.3679,Draw or Away,0.6893,Medium
+2026-12-01,12:00,2026-27,13,Coventry City,Ipswich Town,H,0.4136,0.2684,0.3179,0.6821,0.5864,Home Win,0.4136,Home or Draw,0.6821,Medium
+2026-12-02,12:15,2026-27,13,Newcastle,Man United,H,0.4182,0.2515,0.3303,0.6697,0.5818,Home Win,0.4182,Home or Draw,0.6697,Medium
+2026-12-03,12:00,2026-27,13,Tottenham,Fulham,H,0.4429,0.1701,0.387,0.613,0.5571,Home Win,0.4429,Home or Draw,0.613,Low
