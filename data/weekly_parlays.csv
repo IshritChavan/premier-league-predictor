@@ -1,6 +1,6 @@
 Parlay,Risk_Level,Number_Of_Legs,Estimated_Hit_Probability,Estimated_Hit_Percentage,Legs
-Parlay 1,Highest Confidence,2,0.7598,75.98,Aston Villa vs Everton — Home or Draw (89.7%) | Man City vs Leeds — Home or Draw (84.7%)
-Parlay 2,Low Risk,3,0.6341,63.41,Aston Villa vs Everton — Home or Draw (89.7%) | Man City vs Leeds — Home or Draw (84.7%) | Liverpool vs Sunderland — Home or Draw (83.5%)
-Parlay 3,Medium Risk,4,0.3009,30.09,Aston Villa vs Everton — Home or Draw (89.7%) | Man City vs Leeds — Home or Draw (84.7%) | Chelsea vs Crystal Palace — Home Win (63.0%) | Liverpool vs Sunderland — Home Win (62.8%)
-Parlay 4,High Risk,5,0.0896,8.96,Aston Villa vs Everton — Home Win (66.5%) | Man City vs Leeds — Home Win (63.5%) | Chelsea vs Crystal Palace — Home Win (63.0%) | Liverpool vs Sunderland — Home Win (62.8%) | Tottenham vs Fulham — Home Win (53.5%)
-Parlay 5,Extreme Risk,7,0.021,2.1,Aston Villa vs Everton — Home Win (66.5%) | Man City vs Leeds — Home Win (63.5%) | Chelsea vs Crystal Palace — Home Win (63.0%) | Liverpool vs Sunderland — Home Win (62.8%) | Tottenham vs Fulham — Home Win (53.5%) | Bournemouth vs Brighton — Home Win (52.6%) | Newcastle vs Man United — Home Win (44.7%)
+Parlay 1,Highest Confidence,1,0.6889,68.89,Tottenham vs Fulham — Home or Draw (68.9%)
+Parlay 2,Low Risk,1,0.6889,68.89,Tottenham vs Fulham — Home or Draw (68.9%)
+Parlay 3,Medium Risk,1,0.6889,68.89,Tottenham vs Fulham — Home or Draw (68.9%)
+Parlay 4,High Risk,1,0.5355,53.55,Tottenham vs Fulham — Home Win (53.5%)
+Parlay 5,Extreme Risk,1,0.5355,53.55,Tottenham vs Fulham — Home Win (53.5%)

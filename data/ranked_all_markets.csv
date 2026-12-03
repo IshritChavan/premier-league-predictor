@@ -1,46 +1,6 @@
 Rank,Date,Home_Team,Away_Team,Fixture,Market,Probability,Probability_Percentage
-1,2026-12-02,Aston Villa,Everton,Aston Villa vs Everton,Home or Draw,0.8968,89.68
-2,2026-12-02,Man City,Leeds,Man City vs Leeds,Home or Draw,0.8472,84.72
-3,2026-12-02,Liverpool,Sunderland,Liverpool vs Sunderland,Home or Draw,0.8346,83.46
-4,2026-12-02,Chelsea,Crystal Palace,Chelsea vs Crystal Palace,Home or Draw,0.8224,82.24
-5,2026-12-02,Bournemouth,Brighton,Bournemouth vs Brighton,Home or Draw,0.7431,74.31
-6,2026-12-02,Newcastle,Man United,Newcastle vs Man United,Home or Draw,0.7152,71.52
-7,2026-12-03,Tottenham,Fulham,Tottenham vs Fulham,Home or Draw,0.6889,68.89
-8,2026-12-02,Hull City,Nott'm Forest,Hull City vs Nott'm Forest,Draw or Away,0.6725,67.25
-9,2026-12-02,Brentford,Arsenal,Brentford vs Arsenal,Draw or Away,0.6687,66.87
-10,2026-12-02,Aston Villa,Everton,Aston Villa vs Everton,Home Win,0.6647,66.47
-11,2026-12-02,Brentford,Arsenal,Brentford vs Arsenal,Home or Draw,0.6525,65.25
-12,2026-12-02,Hull City,Nott'm Forest,Hull City vs Nott'm Forest,Home or Draw,0.6387,63.87
-13,2026-12-02,Man City,Leeds,Man City vs Leeds,Home Win,0.6353,63.53
-14,2026-12-02,Chelsea,Crystal Palace,Chelsea vs Crystal Palace,Home Win,0.6303,63.03
-15,2026-12-02,Liverpool,Sunderland,Liverpool vs Sunderland,Home Win,0.6283,62.83
-16,2026-12-02,Newcastle,Man United,Newcastle vs Man United,Draw or Away,0.5533,55.33
-17,2026-12-03,Tottenham,Fulham,Tottenham vs Fulham,Home Win,0.5355,53.55
-18,2026-12-02,Bournemouth,Brighton,Bournemouth vs Brighton,Home Win,0.5261,52.61
-19,2026-12-02,Bournemouth,Brighton,Bournemouth vs Brighton,Draw or Away,0.4739,47.39
-20,2026-12-03,Tottenham,Fulham,Tottenham vs Fulham,Draw or Away,0.4645,46.45
-21,2026-12-02,Newcastle,Man United,Newcastle vs Man United,Home Win,0.4467,44.67
-22,2026-12-02,Liverpool,Sunderland,Liverpool vs Sunderland,Draw or Away,0.3717,37.17
-23,2026-12-02,Chelsea,Crystal Palace,Chelsea vs Crystal Palace,Draw or Away,0.3697,36.97
-24,2026-12-02,Man City,Leeds,Man City vs Leeds,Draw or Away,0.3647,36.47
-25,2026-12-02,Hull City,Nott'm Forest,Hull City vs Nott'm Forest,Away Win,0.3613,36.13
-26,2026-12-02,Brentford,Arsenal,Brentford vs Arsenal,Away Win,0.3475,34.75
-27,2026-12-02,Aston Villa,Everton,Aston Villa vs Everton,Draw or Away,0.3353,33.53
-28,2026-12-02,Brentford,Arsenal,Brentford vs Arsenal,Home Win,0.3313,33.13
-29,2026-12-02,Hull City,Nott'm Forest,Hull City vs Nott'm Forest,Home Win,0.3275,32.75
-30,2026-12-02,Brentford,Arsenal,Brentford vs Arsenal,Draw,0.3211,32.11
-31,2026-12-02,Hull City,Nott'm Forest,Hull City vs Nott'm Forest,Draw,0.3112,31.12
-32,2026-12-03,Tottenham,Fulham,Tottenham vs Fulham,Away Win,0.3111,31.11
-33,2026-12-02,Newcastle,Man United,Newcastle vs Man United,Away Win,0.2848,28.48
-34,2026-12-02,Newcastle,Man United,Newcastle vs Man United,Draw,0.2685,26.85
-35,2026-12-02,Bournemouth,Brighton,Bournemouth vs Brighton,Away Win,0.2569,25.69
-36,2026-12-02,Aston Villa,Everton,Aston Villa vs Everton,Draw,0.2322,23.22
-37,2026-12-02,Bournemouth,Brighton,Bournemouth vs Brighton,Draw,0.217,21.7
-38,2026-12-02,Man City,Leeds,Man City vs Leeds,Draw,0.2119,21.19
-39,2026-12-02,Liverpool,Sunderland,Liverpool vs Sunderland,Draw,0.2063,20.63
-40,2026-12-02,Chelsea,Crystal Palace,Chelsea vs Crystal Palace,Draw,0.1921,19.21
-41,2026-12-02,Chelsea,Crystal Palace,Chelsea vs Crystal Palace,Away Win,0.1776,17.76
-42,2026-12-02,Liverpool,Sunderland,Liverpool vs Sunderland,Away Win,0.1654,16.54
-43,2026-12-03,Tottenham,Fulham,Tottenham vs Fulham,Draw,0.1533,15.33
-44,2026-12-02,Man City,Leeds,Man City vs Leeds,Away Win,0.1528,15.28
-45,2026-12-02,Aston Villa,Everton,Aston Villa vs Everton,Away Win,0.1032,10.32
+1,2026-12-03,Tottenham,Fulham,Tottenham vs Fulham,Home or Draw,0.6889,68.89
+2,2026-12-03,Tottenham,Fulham,Tottenham vs Fulham,Home Win,0.5355,53.55
+3,2026-12-03,Tottenham,Fulham,Tottenham vs Fulham,Draw or Away,0.4645,46.45
+4,2026-12-03,Tottenham,Fulham,Tottenham vs Fulham,Away Win,0.3111,31.11
+5,2026-12-03,Tottenham,Fulham,Tottenham vs Fulham,Draw,0.1533,15.33
