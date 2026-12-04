@@ -2,21 +2,21 @@ Rank,Date,Home_Team,Away_Team,Fixture,Prediction,Probability,Probability_Percent
 1,2026-12-05,Aston Villa,Crystal Palace,Aston Villa vs Crystal Palace,Home Win,0.7392,73.92
 2,2026-12-05,Bournemouth,Hull City,Bournemouth vs Hull City,Home Win,0.695,69.5
 3,2026-12-05,Leeds,Ipswich Town,Leeds vs Ipswich Town,Home Win,0.6557,65.57
-4,2026-12-06,Tottenham,Arsenal,Tottenham vs Arsenal,Away Win,0.5882,58.82
+4,2026-12-06,Tottenham,Arsenal,Tottenham vs Arsenal,Away Win,0.5934,59.34
 5,2026-12-06,Newcastle,Sunderland,Newcastle vs Sunderland,Home Win,0.5547,55.47
 6,2026-12-05,Chelsea,Liverpool,Chelsea vs Liverpool,Away Win,0.5423,54.23
 7,2026-12-05,Man United,Coventry City,Man United vs Coventry City,Home Win,0.5374,53.74
 8,2026-12-05,Nott'm Forest,Brighton,Nott'm Forest vs Brighton,Away Win,0.5101,51.01
-9,2026-12-06,Everton,Fulham,Everton vs Fulham,Home Win,0.4338,43.38
+9,2026-12-06,Everton,Fulham,Everton vs Fulham,Home Win,0.4328,43.28
 10,2026-12-05,Brentford,Man City,Brentford vs Man City,Away Win,0.4061,40.61
-11,2026-12-06,Everton,Fulham,Everton vs Fulham,Away Win,0.3029,30.29
+11,2026-12-06,Everton,Fulham,Everton vs Fulham,Away Win,0.3121,31.21
 12,2026-12-05,Brentford,Man City,Brentford vs Man City,Draw,0.3011,30.11
 13,2026-12-05,Brentford,Man City,Brentford vs Man City,Home Win,0.2929,29.29
-14,2026-12-06,Tottenham,Arsenal,Tottenham vs Arsenal,Home Win,0.2768,27.68
-15,2026-12-05,Chelsea,Liverpool,Chelsea vs Liverpool,Home Win,0.273,27.3
-16,2026-12-05,Man United,Coventry City,Man United vs Coventry City,Draw,0.2699,26.99
-17,2026-12-06,Newcastle,Sunderland,Newcastle vs Sunderland,Draw,0.265,26.5
-18,2026-12-06,Everton,Fulham,Everton vs Fulham,Draw,0.2634,26.34
+14,2026-12-05,Chelsea,Liverpool,Chelsea vs Liverpool,Home Win,0.273,27.3
+15,2026-12-05,Man United,Coventry City,Man United vs Coventry City,Draw,0.2699,26.99
+16,2026-12-06,Newcastle,Sunderland,Newcastle vs Sunderland,Draw,0.265,26.5
+17,2026-12-06,Tottenham,Arsenal,Tottenham vs Arsenal,Home Win,0.2632,26.32
+18,2026-12-06,Everton,Fulham,Everton vs Fulham,Draw,0.2551,25.51
 19,2026-12-05,Nott'm Forest,Brighton,Nott'm Forest vs Brighton,Home Win,0.2549,25.49
 20,2026-12-05,Nott'm Forest,Brighton,Nott'm Forest vs Brighton,Draw,0.2349,23.49
 21,2026-12-05,Leeds,Ipswich Town,Leeds vs Ipswich Town,Draw,0.1976,19.76
@@ -26,6 +26,6 @@ Rank,Date,Home_Team,Away_Team,Fixture,Prediction,Probability,Probability_Percent
 25,2026-12-05,Bournemouth,Hull City,Bournemouth vs Hull City,Draw,0.1735,17.35
 26,2026-12-05,Aston Villa,Crystal Palace,Aston Villa vs Crystal Palace,Draw,0.1592,15.92
 27,2026-12-05,Leeds,Ipswich Town,Leeds vs Ipswich Town,Away Win,0.1467,14.67
-28,2026-12-06,Tottenham,Arsenal,Tottenham vs Arsenal,Draw,0.135,13.5
+28,2026-12-06,Tottenham,Arsenal,Tottenham vs Arsenal,Draw,0.1434,14.34
 29,2026-12-05,Bournemouth,Hull City,Bournemouth vs Hull City,Away Win,0.1315,13.15
 30,2026-12-05,Aston Villa,Crystal Palace,Aston Villa vs Crystal Palace,Away Win,0.1016,10.16
