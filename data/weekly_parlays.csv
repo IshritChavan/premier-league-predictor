@@ -1,6 +1,6 @@
 Parlay,Risk_Level,Number_Of_Legs,Estimated_Hit_Probability,Estimated_Hit_Percentage,Legs
-Parlay 1,Highest Confidence,2,0.604,60.4,Newcastle vs Sunderland — Home or Draw (82.0%) | Tottenham vs Arsenal — Draw or Away (73.7%)
-Parlay 2,Low Risk,3,0.4155,41.55,Newcastle vs Sunderland — Home or Draw (82.0%) | Tottenham vs Arsenal — Draw or Away (73.7%) | Everton vs Fulham — Home or Draw (68.8%)
-Parlay 3,Medium Risk,3,0.2614,26.14,Newcastle vs Sunderland — Home or Draw (82.0%) | Tottenham vs Arsenal — Draw or Away (73.7%) | Everton vs Fulham — Home Win (43.3%)
-Parlay 4,High Risk,3,0.1425,14.25,Tottenham vs Arsenal — Away Win (59.3%) | Newcastle vs Sunderland — Home Win (55.5%) | Everton vs Fulham — Home Win (43.3%)
-Parlay 5,Extreme Risk,3,0.1425,14.25,Tottenham vs Arsenal — Away Win (59.3%) | Newcastle vs Sunderland — Home Win (55.5%) | Everton vs Fulham — Home Win (43.3%)
+Parlay 1,Highest Confidence,2,0.8101,81.01,Arsenal vs Bournemouth — Home or Draw (91.9%) | Man City vs Chelsea — Home or Draw (88.1%)
+Parlay 2,Low Risk,3,0.694,69.4,Arsenal vs Bournemouth — Home or Draw (91.9%) | Man City vs Chelsea — Home or Draw (88.1%) | Brighton vs Everton — Home or Draw (85.7%)
+Parlay 3,Medium Risk,4,0.3399,33.99,Arsenal vs Bournemouth — Home or Draw (91.9%) | Man City vs Chelsea — Home or Draw (88.1%) | Brighton vs Everton — Home Win (70.4%) | Coventry City vs Aston Villa — Away Win (59.6%)
+Parlay 4,High Risk,5,0.1068,10.68,Arsenal vs Bournemouth — Home Win (71.9%) | Brighton vs Everton — Home Win (70.4%) | Man City vs Chelsea — Home Win (67.8%) | Coventry City vs Aston Villa — Away Win (59.6%) | Liverpool vs Leeds — Home Win (52.2%)
+Parlay 5,Extreme Risk,7,0.0261,2.61,Arsenal vs Bournemouth — Home Win (71.9%) | Brighton vs Everton — Home Win (70.4%) | Man City vs Chelsea — Home Win (67.8%) | Coventry City vs Aston Villa — Away Win (59.6%) | Liverpool vs Leeds — Home Win (52.2%) | Ipswich Town vs Newcastle — Away Win (49.8%) | Crystal Palace vs Man United — Away Win (49.2%)
