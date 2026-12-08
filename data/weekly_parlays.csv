@@ -1,6 +1,6 @@
 Parlay,Risk_Level,Number_Of_Legs,Estimated_Hit_Probability,Estimated_Hit_Percentage,Legs
-Parlay 1,Highest Confidence,2,0.8101,81.01,Arsenal vs Bournemouth — Home or Draw (91.9%) | Man City vs Chelsea — Home or Draw (88.1%)
-Parlay 2,Low Risk,3,0.694,69.4,Arsenal vs Bournemouth — Home or Draw (91.9%) | Man City vs Chelsea — Home or Draw (88.1%) | Brighton vs Everton — Home or Draw (85.7%)
-Parlay 3,Medium Risk,4,0.3399,33.99,Arsenal vs Bournemouth — Home or Draw (91.9%) | Man City vs Chelsea — Home or Draw (88.1%) | Brighton vs Everton — Home Win (70.4%) | Coventry City vs Aston Villa — Away Win (59.6%)
-Parlay 4,High Risk,5,0.1068,10.68,Arsenal vs Bournemouth — Home Win (71.9%) | Brighton vs Everton — Home Win (70.4%) | Man City vs Chelsea — Home Win (67.8%) | Coventry City vs Aston Villa — Away Win (59.6%) | Liverpool vs Leeds — Home Win (52.2%)
-Parlay 5,Extreme Risk,7,0.0261,2.61,Arsenal vs Bournemouth — Home Win (71.9%) | Brighton vs Everton — Home Win (70.4%) | Man City vs Chelsea — Home Win (67.8%) | Coventry City vs Aston Villa — Away Win (59.6%) | Liverpool vs Leeds — Home Win (52.2%) | Ipswich Town vs Newcastle — Away Win (49.8%) | Crystal Palace vs Man United — Away Win (49.2%)
+Parlay 1,Highest Confidence,2,0.7842,78.42,Arsenal vs Bournemouth — Home or Draw (89.7%) | Man City vs Chelsea — Home or Draw (87.4%)
+Parlay 2,Low Risk,3,0.6536,65.36,Arsenal vs Bournemouth — Home or Draw (89.7%) | Man City vs Chelsea — Home or Draw (87.4%) | Coventry City vs Aston Villa — Draw or Away (83.3%)
+Parlay 3,Medium Risk,4,0.3572,35.72,Arsenal vs Bournemouth — Home or Draw (89.7%) | Man City vs Chelsea — Home or Draw (87.4%) | Brighton vs Everton — Home Win (68.6%) | Coventry City vs Aston Villa — Away Win (66.4%)
+Parlay 4,High Risk,5,0.1119,11.19,Arsenal vs Bournemouth — Home Win (70.6%) | Brighton vs Everton — Home Win (68.6%) | Coventry City vs Aston Villa — Away Win (66.4%) | Man City vs Chelsea — Home Win (65.5%) | Ipswich Town vs Newcastle — Away Win (53.2%)
+Parlay 5,Extreme Risk,7,0.0249,2.49,Arsenal vs Bournemouth — Home Win (70.6%) | Brighton vs Everton — Home Win (68.6%) | Coventry City vs Aston Villa — Away Win (66.4%) | Man City vs Chelsea — Home Win (65.5%) | Ipswich Town vs Newcastle — Away Win (53.2%) | Crystal Palace vs Man United — Away Win (47.5%) | Liverpool vs Leeds — Home Win (46.8%)
