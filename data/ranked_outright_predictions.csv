@@ -2,30 +2,18 @@ Rank,Date,Home_Team,Away_Team,Fixture,Prediction,Probability,Probability_Percent
 1,2026-12-13,Arsenal,Bournemouth,Arsenal vs Bournemouth,Home Win,0.7058,70.58
 2,2026-12-13,Brighton,Everton,Brighton vs Everton,Home Win,0.6857,68.57
 3,2026-12-13,Coventry City,Aston Villa,Coventry City vs Aston Villa,Away Win,0.6642,66.42
-4,2026-12-12,Man City,Chelsea,Man City vs Chelsea,Home Win,0.6549,65.49
-5,2026-12-12,Ipswich Town,Newcastle,Ipswich Town vs Newcastle,Away Win,0.5317,53.17
-6,2026-12-13,Crystal Palace,Man United,Crystal Palace vs Man United,Away Win,0.475,47.5
-7,2026-12-12,Liverpool,Leeds,Liverpool vs Leeds,Home Win,0.4675,46.75
-8,2026-12-12,Fulham,Brentford,Fulham vs Brentford,Home Win,0.4475,44.75
-9,2026-12-14,Hull City,Tottenham,Hull City vs Tottenham,Away Win,0.3846,38.46
-10,2026-12-13,Sunderland,Nott'm Forest,Sunderland vs Nott'm Forest,Home Win,0.3835,38.35
-11,2026-12-13,Sunderland,Nott'm Forest,Sunderland vs Nott'm Forest,Draw,0.343,34.3
-12,2026-12-14,Hull City,Tottenham,Hull City vs Tottenham,Home Win,0.3392,33.92
-13,2026-12-12,Fulham,Brentford,Fulham vs Brentford,Away Win,0.3036,30.36
-14,2026-12-14,Hull City,Tottenham,Hull City vs Tottenham,Draw,0.2762,27.62
-15,2026-12-13,Sunderland,Nott'm Forest,Sunderland vs Nott'm Forest,Away Win,0.2736,27.36
-16,2026-12-12,Liverpool,Leeds,Liverpool vs Leeds,Away Win,0.2723,27.23
-17,2026-12-12,Ipswich Town,Newcastle,Ipswich Town vs Newcastle,Draw,0.2698,26.98
-18,2026-12-13,Crystal Palace,Man United,Crystal Palace vs Man United,Draw,0.269,26.9
-19,2026-12-12,Liverpool,Leeds,Liverpool vs Leeds,Draw,0.2602,26.02
-20,2026-12-13,Crystal Palace,Man United,Crystal Palace vs Man United,Home Win,0.256,25.6
-21,2026-12-12,Fulham,Brentford,Fulham vs Brentford,Draw,0.249,24.9
-22,2026-12-12,Man City,Chelsea,Man City vs Chelsea,Draw,0.2191,21.91
-23,2026-12-12,Ipswich Town,Newcastle,Ipswich Town vs Newcastle,Home Win,0.1985,19.85
-24,2026-12-13,Arsenal,Bournemouth,Arsenal vs Bournemouth,Draw,0.1916,19.16
-25,2026-12-13,Brighton,Everton,Brighton vs Everton,Away Win,0.17,17.0
-26,2026-12-13,Coventry City,Aston Villa,Coventry City vs Aston Villa,Draw,0.1692,16.92
-27,2026-12-13,Coventry City,Aston Villa,Coventry City vs Aston Villa,Home Win,0.1666,16.66
-28,2026-12-13,Brighton,Everton,Brighton vs Everton,Draw,0.1443,14.43
-29,2026-12-12,Man City,Chelsea,Man City vs Chelsea,Away Win,0.126,12.6
-30,2026-12-13,Arsenal,Bournemouth,Arsenal vs Bournemouth,Away Win,0.1027,10.27
+4,2026-12-13,Crystal Palace,Man United,Crystal Palace vs Man United,Away Win,0.475,47.5
+5,2026-12-14,Hull City,Tottenham,Hull City vs Tottenham,Away Win,0.3846,38.46
+6,2026-12-13,Sunderland,Nott'm Forest,Sunderland vs Nott'm Forest,Home Win,0.3835,38.35
+7,2026-12-13,Sunderland,Nott'm Forest,Sunderland vs Nott'm Forest,Draw,0.343,34.3
+8,2026-12-14,Hull City,Tottenham,Hull City vs Tottenham,Home Win,0.3392,33.92
+9,2026-12-14,Hull City,Tottenham,Hull City vs Tottenham,Draw,0.2762,27.62
+10,2026-12-13,Sunderland,Nott'm Forest,Sunderland vs Nott'm Forest,Away Win,0.2736,27.36
+11,2026-12-13,Crystal Palace,Man United,Crystal Palace vs Man United,Draw,0.269,26.9
+12,2026-12-13,Crystal Palace,Man United,Crystal Palace vs Man United,Home Win,0.256,25.6
+13,2026-12-13,Arsenal,Bournemouth,Arsenal vs Bournemouth,Draw,0.1916,19.16
+14,2026-12-13,Brighton,Everton,Brighton vs Everton,Away Win,0.17,17.0
+15,2026-12-13,Coventry City,Aston Villa,Coventry City vs Aston Villa,Draw,0.1692,16.92
+16,2026-12-13,Coventry City,Aston Villa,Coventry City vs Aston Villa,Home Win,0.1666,16.66
+17,2026-12-13,Brighton,Everton,Brighton vs Everton,Draw,0.1443,14.43
+18,2026-12-13,Arsenal,Bournemouth,Arsenal vs Bournemouth,Away Win,0.1027,10.27

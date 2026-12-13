@@ -1,11 +1,7 @@
 Date,Time,Season,Matchweek,Home_Team,Away_Team,Predicted_Result,Home_Win_Probability,Draw_Probability,Away_Win_Probability,Home_Or_Draw_Probability,Draw_Or_Away_Probability,Best_Single_Result,Best_Single_Probability,Highest_Probability_Market,Highest_Probability,Confidence
 2026-12-13,06:00,2026-27,15,Arsenal,Bournemouth,H,0.7058,0.1916,0.1027,0.8973,0.2942,Home Win,0.7058,Home or Draw,0.8973,High
-2026-12-12,09:30,2026-27,15,Man City,Chelsea,H,0.6549,0.2191,0.126,0.874,0.3451,Home Win,0.6549,Home or Draw,0.874,High
 2026-12-13,08:30,2026-27,15,Coventry City,Aston Villa,A,0.1666,0.1692,0.6642,0.3358,0.8334,Away Win,0.6642,Draw or Away,0.8334,High
 2026-12-13,06:00,2026-27,15,Brighton,Everton,H,0.6857,0.1443,0.17,0.83,0.3143,Home Win,0.6857,Home or Draw,0.83,High
-2026-12-12,07:00,2026-27,15,Ipswich Town,Newcastle,A,0.1985,0.2698,0.5317,0.4683,0.8015,Away Win,0.5317,Draw or Away,0.8015,High
 2026-12-13,11:00,2026-27,15,Crystal Palace,Man United,A,0.256,0.269,0.475,0.525,0.744,Away Win,0.475,Draw or Away,0.744,Medium
-2026-12-12,07:00,2026-27,15,Liverpool,Leeds,H,0.4675,0.2602,0.2723,0.7277,0.5325,Home Win,0.4675,Home or Draw,0.7277,Medium
 2026-12-13,06:00,2026-27,15,Sunderland,Nott'm Forest,H,0.3835,0.343,0.2736,0.7264,0.6165,Home Win,0.3835,Home or Draw,0.7264,Medium
-2026-12-12,07:00,2026-27,15,Fulham,Brentford,H,0.4475,0.249,0.3036,0.6964,0.5525,Home Win,0.4475,Home or Draw,0.6964,Medium
 2026-12-14,12:00,2026-27,15,Hull City,Tottenham,A,0.3392,0.2762,0.3846,0.6154,0.6608,Away Win,0.3846,Draw or Away,0.6608,Medium
