@@ -1,6 +1,6 @@
 Parlay,Risk_Level,Number_Of_Legs,Estimated_Hit_Probability,Estimated_Hit_Percentage,Legs
-Parlay 1,Highest Confidence,2,0.7478,74.78,Arsenal vs Bournemouth — Home or Draw (89.7%) | Coventry City vs Aston Villa — Draw or Away (83.3%)
-Parlay 2,Low Risk,3,0.6207,62.07,Arsenal vs Bournemouth — Home or Draw (89.7%) | Coventry City vs Aston Villa — Draw or Away (83.3%) | Brighton vs Everton — Home or Draw (83.0%)
-Parlay 3,Medium Risk,4,0.2436,24.36,Arsenal vs Bournemouth — Home or Draw (89.7%) | Coventry City vs Aston Villa — Draw or Away (83.3%) | Brighton vs Everton — Home Win (68.6%) | Crystal Palace vs Man United — Away Win (47.5%)
-Parlay 4,High Risk,5,0.0587,5.87,Arsenal vs Bournemouth — Home Win (70.6%) | Brighton vs Everton — Home Win (68.6%) | Coventry City vs Aston Villa — Away Win (66.4%) | Crystal Palace vs Man United — Away Win (47.5%) | Hull City vs Tottenham — Away Win (38.5%)
-Parlay 5,Extreme Risk,6,0.0225,2.25,Arsenal vs Bournemouth — Home Win (70.6%) | Brighton vs Everton — Home Win (68.6%) | Coventry City vs Aston Villa — Away Win (66.4%) | Crystal Palace vs Man United — Away Win (47.5%) | Hull City vs Tottenham — Away Win (38.5%) | Sunderland vs Nott'm Forest — Home Win (38.4%)
+Parlay 1,Highest Confidence,1,0.6608,66.08,Hull City vs Tottenham — Draw or Away (66.1%)
+Parlay 2,Low Risk,1,0.6608,66.08,Hull City vs Tottenham — Draw or Away (66.1%)
+Parlay 3,Medium Risk,1,0.6608,66.08,Hull City vs Tottenham — Draw or Away (66.1%)
+Parlay 4,High Risk,1,0.3846,38.46,Hull City vs Tottenham — Away Win (38.5%)
+Parlay 5,Extreme Risk,1,0.3846,38.46,Hull City vs Tottenham — Away Win (38.5%)
