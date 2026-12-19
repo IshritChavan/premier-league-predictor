@@ -1,51 +1,26 @@
 Rank,Date,Home_Team,Away_Team,Fixture,Market,Probability,Probability_Percentage
-1,2026-12-19,Man City,Hull City,Man City vs Hull City,Home or Draw,0.9425,94.25
-2,2026-12-20,Arsenal,Man United,Arsenal vs Man United,Home or Draw,0.9199,91.99
-3,2026-12-19,Bournemouth,Coventry City,Bournemouth vs Coventry City,Home or Draw,0.9101,91.01
-4,2026-12-20,Brighton,Ipswich Town,Brighton vs Ipswich Town,Home or Draw,0.8576,85.76
-5,2026-12-19,Brentford,Newcastle,Brentford vs Newcastle,Home or Draw,0.843,84.3
-6,2026-12-20,Sunderland,Crystal Palace,Sunderland vs Crystal Palace,Home or Draw,0.8239,82.39
-7,2026-12-19,Leeds,Fulham,Leeds vs Fulham,Home or Draw,0.811,81.1
-8,2026-12-19,Bournemouth,Coventry City,Bournemouth vs Coventry City,Home Win,0.7616,76.16
-9,2026-12-19,Man City,Hull City,Man City vs Hull City,Home Win,0.7532,75.32
-10,2026-12-20,Nott'm Forest,Everton,Nott'm Forest vs Everton,Home or Draw,0.7522,75.22
-11,2026-12-20,Arsenal,Man United,Arsenal vs Man United,Home Win,0.7432,74.32
-12,2026-12-20,Brighton,Ipswich Town,Brighton vs Ipswich Town,Home Win,0.7308,73.08
-13,2026-12-19,Liverpool,Tottenham,Liverpool vs Tottenham,Home or Draw,0.7164,71.64
-14,2026-12-21,Chelsea,Aston Villa,Chelsea vs Aston Villa,Draw or Away,0.6405,64.05
-15,2026-12-21,Chelsea,Aston Villa,Chelsea vs Aston Villa,Home or Draw,0.6206,62.06
-16,2026-12-19,Leeds,Fulham,Leeds vs Fulham,Home Win,0.5735,57.35
-17,2026-12-19,Brentford,Newcastle,Brentford vs Newcastle,Home Win,0.5354,53.54
-18,2026-12-20,Sunderland,Crystal Palace,Sunderland vs Crystal Palace,Home Win,0.5151,51.51
-19,2026-12-19,Liverpool,Tottenham,Liverpool vs Tottenham,Home Win,0.5151,51.51
-20,2026-12-20,Nott'm Forest,Everton,Nott'm Forest vs Everton,Home Win,0.5126,51.26
-21,2026-12-20,Nott'm Forest,Everton,Nott'm Forest vs Everton,Draw or Away,0.4874,48.74
-22,2026-12-19,Liverpool,Tottenham,Liverpool vs Tottenham,Draw or Away,0.4849,48.49
-23,2026-12-20,Sunderland,Crystal Palace,Sunderland vs Crystal Palace,Draw or Away,0.4849,48.49
-24,2026-12-19,Brentford,Newcastle,Brentford vs Newcastle,Draw or Away,0.4646,46.46
-25,2026-12-19,Leeds,Fulham,Leeds vs Fulham,Draw or Away,0.4265,42.65
-26,2026-12-21,Chelsea,Aston Villa,Chelsea vs Aston Villa,Away Win,0.3794,37.94
-27,2026-12-21,Chelsea,Aston Villa,Chelsea vs Aston Villa,Home Win,0.3595,35.95
-28,2026-12-20,Sunderland,Crystal Palace,Sunderland vs Crystal Palace,Draw,0.3088,30.88
-29,2026-12-19,Brentford,Newcastle,Brentford vs Newcastle,Draw,0.3076,30.76
-30,2026-12-19,Liverpool,Tottenham,Liverpool vs Tottenham,Away Win,0.2836,28.36
-31,2026-12-20,Brighton,Ipswich Town,Brighton vs Ipswich Town,Draw or Away,0.2692,26.92
-32,2026-12-21,Chelsea,Aston Villa,Chelsea vs Aston Villa,Draw,0.2611,26.11
-33,2026-12-20,Arsenal,Man United,Arsenal vs Man United,Draw or Away,0.2568,25.68
-34,2026-12-20,Nott'm Forest,Everton,Nott'm Forest vs Everton,Away Win,0.2478,24.78
-35,2026-12-19,Man City,Hull City,Man City vs Hull City,Draw or Away,0.2468,24.68
-36,2026-12-20,Nott'm Forest,Everton,Nott'm Forest vs Everton,Draw,0.2396,23.96
-37,2026-12-19,Bournemouth,Coventry City,Bournemouth vs Coventry City,Draw or Away,0.2384,23.84
-38,2026-12-19,Leeds,Fulham,Leeds vs Fulham,Draw,0.2375,23.75
-39,2026-12-19,Liverpool,Tottenham,Liverpool vs Tottenham,Draw,0.2013,20.13
-40,2026-12-19,Man City,Hull City,Man City vs Hull City,Draw,0.1893,18.93
-41,2026-12-19,Leeds,Fulham,Leeds vs Fulham,Away Win,0.189,18.9
-42,2026-12-20,Arsenal,Man United,Arsenal vs Man United,Draw,0.1766,17.66
-43,2026-12-20,Sunderland,Crystal Palace,Sunderland vs Crystal Palace,Away Win,0.1761,17.61
-44,2026-12-19,Brentford,Newcastle,Brentford vs Newcastle,Away Win,0.157,15.7
-45,2026-12-19,Bournemouth,Coventry City,Bournemouth vs Coventry City,Draw,0.1485,14.85
-46,2026-12-20,Brighton,Ipswich Town,Brighton vs Ipswich Town,Away Win,0.1424,14.24
-47,2026-12-20,Brighton,Ipswich Town,Brighton vs Ipswich Town,Draw,0.1268,12.68
-48,2026-12-19,Bournemouth,Coventry City,Bournemouth vs Coventry City,Away Win,0.0899,8.99
-49,2026-12-20,Arsenal,Man United,Arsenal vs Man United,Away Win,0.0801,8.01
-50,2026-12-19,Man City,Hull City,Man City vs Hull City,Away Win,0.0575,5.75
+1,2026-12-20,Arsenal,Man United,Arsenal vs Man United,Home or Draw,0.9199,91.99
+2,2026-12-20,Brighton,Ipswich Town,Brighton vs Ipswich Town,Home or Draw,0.8576,85.76
+3,2026-12-20,Sunderland,Crystal Palace,Sunderland vs Crystal Palace,Home or Draw,0.8239,82.39
+4,2026-12-20,Nott'm Forest,Everton,Nott'm Forest vs Everton,Home or Draw,0.7522,75.22
+5,2026-12-20,Arsenal,Man United,Arsenal vs Man United,Home Win,0.7432,74.32
+6,2026-12-20,Brighton,Ipswich Town,Brighton vs Ipswich Town,Home Win,0.7308,73.08
+7,2026-12-21,Chelsea,Aston Villa,Chelsea vs Aston Villa,Draw or Away,0.6405,64.05
+8,2026-12-21,Chelsea,Aston Villa,Chelsea vs Aston Villa,Home or Draw,0.6206,62.06
+9,2026-12-20,Sunderland,Crystal Palace,Sunderland vs Crystal Palace,Home Win,0.5151,51.51
+10,2026-12-20,Nott'm Forest,Everton,Nott'm Forest vs Everton,Home Win,0.5126,51.26
+11,2026-12-20,Nott'm Forest,Everton,Nott'm Forest vs Everton,Draw or Away,0.4874,48.74
+12,2026-12-20,Sunderland,Crystal Palace,Sunderland vs Crystal Palace,Draw or Away,0.4849,48.49
+13,2026-12-21,Chelsea,Aston Villa,Chelsea vs Aston Villa,Away Win,0.3794,37.94
+14,2026-12-21,Chelsea,Aston Villa,Chelsea vs Aston Villa,Home Win,0.3595,35.95
+15,2026-12-20,Sunderland,Crystal Palace,Sunderland vs Crystal Palace,Draw,0.3088,30.88
+16,2026-12-20,Brighton,Ipswich Town,Brighton vs Ipswich Town,Draw or Away,0.2692,26.92
+17,2026-12-21,Chelsea,Aston Villa,Chelsea vs Aston Villa,Draw,0.2611,26.11
+18,2026-12-20,Arsenal,Man United,Arsenal vs Man United,Draw or Away,0.2568,25.68
+19,2026-12-20,Nott'm Forest,Everton,Nott'm Forest vs Everton,Away Win,0.2478,24.78
+20,2026-12-20,Nott'm Forest,Everton,Nott'm Forest vs Everton,Draw,0.2396,23.96
+21,2026-12-20,Arsenal,Man United,Arsenal vs Man United,Draw,0.1766,17.66
+22,2026-12-20,Sunderland,Crystal Palace,Sunderland vs Crystal Palace,Away Win,0.1761,17.61
+23,2026-12-20,Brighton,Ipswich Town,Brighton vs Ipswich Town,Away Win,0.1424,14.24
+24,2026-12-20,Brighton,Ipswich Town,Brighton vs Ipswich Town,Draw,0.1268,12.68
+25,2026-12-20,Arsenal,Man United,Arsenal vs Man United,Away Win,0.0801,8.01

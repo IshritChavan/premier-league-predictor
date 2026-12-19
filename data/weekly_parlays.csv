@@ -1,6 +1,6 @@
 Parlay,Risk_Level,Number_Of_Legs,Estimated_Hit_Probability,Estimated_Hit_Percentage,Legs
-Parlay 1,Highest Confidence,2,0.867,86.7,Man City vs Hull City — Home or Draw (94.2%) | Arsenal vs Man United — Home or Draw (92.0%)
-Parlay 2,Low Risk,3,0.7891,78.91,Man City vs Hull City — Home or Draw (94.2%) | Arsenal vs Man United — Home or Draw (92.0%) | Bournemouth vs Coventry City — Home or Draw (91.0%)
-Parlay 3,Medium Risk,4,0.4826,48.26,Man City vs Hull City — Home or Draw (94.2%) | Arsenal vs Man United — Home or Draw (92.0%) | Bournemouth vs Coventry City — Home Win (76.2%) | Brighton vs Ipswich Town — Home Win (73.1%)
-Parlay 4,High Risk,5,0.1787,17.87,Bournemouth vs Coventry City — Home Win (76.2%) | Man City vs Hull City — Home Win (75.3%) | Arsenal vs Man United — Home Win (74.3%) | Brighton vs Ipswich Town — Home Win (73.1%) | Leeds vs Fulham — Home Win (57.4%)
-Parlay 5,Extreme Risk,7,0.0493,4.93,Bournemouth vs Coventry City — Home Win (76.2%) | Man City vs Hull City — Home Win (75.3%) | Arsenal vs Man United — Home Win (74.3%) | Brighton vs Ipswich Town — Home Win (73.1%) | Leeds vs Fulham — Home Win (57.4%) | Brentford vs Newcastle — Home Win (53.5%) | Sunderland vs Crystal Palace — Home Win (51.5%)
+Parlay 1,Highest Confidence,2,0.7889,78.89,Arsenal vs Man United — Home or Draw (92.0%) | Brighton vs Ipswich Town — Home or Draw (85.8%)
+Parlay 2,Low Risk,3,0.65,65.0,Arsenal vs Man United — Home or Draw (92.0%) | Brighton vs Ipswich Town — Home or Draw (85.8%) | Sunderland vs Crystal Palace — Home or Draw (82.4%)
+Parlay 3,Medium Risk,4,0.2083,20.83,Arsenal vs Man United — Home or Draw (92.0%) | Brighton vs Ipswich Town — Home or Draw (85.8%) | Sunderland vs Crystal Palace — Home Win (51.5%) | Nott'm Forest vs Everton — Home Win (51.3%)
+Parlay 4,High Risk,5,0.0544,5.44,Arsenal vs Man United — Home Win (74.3%) | Brighton vs Ipswich Town — Home Win (73.1%) | Sunderland vs Crystal Palace — Home Win (51.5%) | Nott'm Forest vs Everton — Home Win (51.3%) | Chelsea vs Aston Villa — Away Win (37.9%)
+Parlay 5,Extreme Risk,5,0.0544,5.44,Arsenal vs Man United — Home Win (74.3%) | Brighton vs Ipswich Town — Home Win (73.1%) | Sunderland vs Crystal Palace — Home Win (51.5%) | Nott'm Forest vs Everton — Home Win (51.3%) | Chelsea vs Aston Villa — Away Win (37.9%)
