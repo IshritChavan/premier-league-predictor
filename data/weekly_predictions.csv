@@ -3,7 +3,6 @@ Date,Time,Season,Matchweek,Home_Team,Away_Team,Predicted_Result,Home_Win_Probabi
 2026-12-26,07:00,2026-27,17,Fulham,Brighton,A,0.177,0.1928,0.6302,0.3698,0.823,Away Win,0.6302,Draw or Away,0.823,High
 2026-12-27,11:00,2026-27,17,Crystal Palace,Arsenal,A,0.1802,0.301,0.5188,0.4812,0.8198,Away Win,0.5188,Draw or Away,0.8198,High
 2026-12-26,07:00,2026-27,17,Ipswich Town,Brentford,A,0.1871,0.2363,0.5766,0.4234,0.8129,Away Win,0.5766,Draw or Away,0.8129,High
-2026-12-26,04:30,2026-27,17,Aston Villa,Leeds,H,0.5378,0.2639,0.1983,0.8017,0.4622,Home Win,0.5378,Home or Draw,0.8017,High
 2026-12-26,07:00,2026-27,17,Tottenham,Bournemouth,A,0.2317,0.1617,0.6066,0.3934,0.7683,Away Win,0.6066,Draw or Away,0.7683,Medium
 2026-12-26,07:00,2026-27,17,Everton,Sunderland,H,0.4738,0.2818,0.2444,0.7556,0.5262,Home Win,0.4738,Home or Draw,0.7556,Medium
 2026-12-26,09:30,2026-27,17,Hull City,Liverpool,A,0.277,0.2354,0.4877,0.5123,0.723,Away Win,0.4877,Draw or Away,0.723,Medium
