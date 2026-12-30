@@ -149,3 +149,13 @@ Date,Time,Season,Matchweek,Home_Team,Away_Team,Predicted_Result,Home_Win_Probabi
 2026-12-30,11:30,2026-27,18,Fulham,Arsenal,A,0.2369,0.2142,0.5489,0.4511,0.7631,Away Win,0.5489,Draw or Away,0.7631,Medium
 2026-12-30,11:30,2026-27,18,Man United,Sunderland,H,0.591,0.1663,0.2427,0.7573,0.409,Home Win,0.591,Home or Draw,0.7573,Medium
 2026-12-29,11:30,2026-27,18,Hull City,Leeds,A,0.2724,0.2631,0.4645,0.5355,0.7276,Away Win,0.4645,Draw or Away,0.7276,Medium
+2027-01-02,07:00,2026-27,19,Arsenal,Ipswich Town,H,0.8758,0.0984,0.0258,0.9742,0.1242,Home Win,0.8758,Home or Draw,0.9742,High
+2027-01-02,07:00,2026-27,19,Liverpool,Coventry City,H,0.7542,0.1428,0.103,0.897,0.2458,Home Win,0.7542,Home or Draw,0.897,High
+2027-01-03,08:30,2026-27,19,Man City,Tottenham,H,0.7117,0.18,0.1083,0.8917,0.2883,Home Win,0.7117,Home or Draw,0.8917,High
+2027-01-02,07:00,2026-27,19,Brentford,Crystal Palace,H,0.6219,0.2627,0.1154,0.8846,0.3781,Home Win,0.6219,Home or Draw,0.8846,High
+2027-01-02,07:00,2026-27,19,Sunderland,Hull City,H,0.5509,0.2806,0.1684,0.8316,0.4491,Home Win,0.5509,Home or Draw,0.8316,High
+2027-01-01,12:00,2026-27,19,Leeds,Everton,H,0.5661,0.2295,0.2044,0.7956,0.4339,Home Win,0.5661,Home or Draw,0.7956,Medium
+2027-01-02,07:00,2026-27,19,Nott'm Forest,Fulham,H,0.5609,0.2106,0.2284,0.7716,0.4391,Home Win,0.5609,Home or Draw,0.7716,Medium
+2027-01-03,06:00,2026-27,19,Chelsea,Newcastle,H,0.4991,0.2068,0.2941,0.7059,0.5009,Home Win,0.4991,Home or Draw,0.7059,Medium
+2027-01-02,04:30,2026-27,19,Brighton,Man United,H,0.5135,0.1916,0.2949,0.7051,0.4865,Home Win,0.5135,Home or Draw,0.7051,Medium
+2027-01-02,09:30,2026-27,19,Bournemouth,Aston Villa,H,0.3944,0.215,0.3907,0.6093,0.6056,Home Win,0.3944,Home or Draw,0.6093,Low
